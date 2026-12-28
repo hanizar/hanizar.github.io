@@ -17,7 +17,7 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            min-height: 90vh;
+            min-height: 85vh;
             padding: 2rem;
             text-align: center;
             background: radial-gradient(circle at top, #1f2937, #0d1117);
@@ -34,7 +34,7 @@
         .subtitle { color: #8b949e; font-size: 1.1rem; margin-bottom: 1.2rem; }
         .bio {
             max-width: 600px;
-            margin: 0 auto 1.8rem;
+            margin: 0 auto 1.5rem;
             color: #c9d1d9;
         }
         .links {
@@ -42,6 +42,7 @@
             gap: 0.8rem;
             justify-content: center;
             flex-wrap: wrap;
+            margin-bottom: 1.8rem;
         }
         .links a {
             padding: 0.6rem 1.2rem;
@@ -54,14 +55,14 @@
         }
         .links a:hover { background: #58a6ff; color: #0d1117; }
         .code-card {
-            max-width: 700px;
-            margin: 2rem auto 0;
+            max-width: 650px;
+            margin: 0 auto;
             background: #161b22;
             border: 1px solid #30363d;
             border-radius: 8px;
             padding: 1.2rem 1.5rem;
             text-align: left;
-            font-family: 'Fira Code', monospace;
+            font-family: 'Fira Code', 'Courier New', monospace;
             font-size: 0.9rem;
             color: #c9d1d9;
             overflow-x: auto;
@@ -69,6 +70,7 @@
         .code-card .comment { color: #8b949e; }
         .code-card .kw { color: #ff7b72; }
         .code-card .str { color: #a5d6ff; }
+        .code-card .fn { color: #d2a8ff; }
         .projects { padding: 3rem 2rem; max-width: 900px; margin: 0 auto; }
         .projects h2 { text-align: center; font-size: 2rem; margin-bottom: 2rem; color: #58a6ff; }
         .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; }
@@ -100,7 +102,7 @@
 
         <div class="code-card">
             <span class="comment"># quick intro in Python</span><br>
-            <span class="kw">class</span> Developer:<br>
+            <span class="kw">class</span> <span class="fn">Developer</span>:<br>
             &nbsp;&nbsp;name = <span class="str">"Hanieh Zarghami"</span><br>
             &nbsp;&nbsp;role = <span class="str">"Backend & AI"</span><br>
             &nbsp;&nbsp;stack = [<span class="str">"Python"</span>, <span class="str">"PostgreSQL"</span>, <span class="str">"ML"</span>]
